@@ -9,7 +9,7 @@ app.use(cookieParser());
 app.use(cors({
    origin: [
       "http://localhost:5173",
-      "https://skill-match-ai-six.vercel.app"
+      "https://skill-match-ai-frontend.vercel.app/"
    ],
    credentials: true
 }));
